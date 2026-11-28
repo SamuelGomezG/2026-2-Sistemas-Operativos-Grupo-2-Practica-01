@@ -5,7 +5,6 @@ y se comunican de dos formas: con **FIFO** mediante tuberias (parte A) y con **m
 y semáforos POSIX** (parte B). El usuario ve el mismo resultado en ambas versiones a pesar de que su proceso de comunicación es diferente.
 
 Integrantes: Samuel Gomez Guio,
-	     Maikol Andres Ovalle Roa,
 	     Leiner Esteban Reyes Agudelo.
 
 ## 1. Dataset
